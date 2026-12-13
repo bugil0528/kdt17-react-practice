@@ -16,6 +16,19 @@ body {
   min-height: 100vh;
   gap: 24px;
   background-color: #f1f5f9;
+  transition: background-color 0.3s ease;
+}
+
+.traffic-app.signal-red {
+  background-color: #fee2e2;
+}
+
+.traffic-app.signal-yellow {
+  background-color: #fef9c3;
+}
+
+.traffic-app.signal-green {
+  background-color: #dcfce7;
 }
 
 .traffic-app h1 {
@@ -35,6 +48,7 @@ body {
 }
 
 .light {
+  flex-shrink: 0;
   width: 80px;
   height: 80px;
   border-radius: 50%;
@@ -62,7 +76,20 @@ body {
 .message {
   color: #334155;
   font-size: 24px;
-  gap: 12px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.message.message-red {
+  color: #dc2626;
+}
+
+.message.message-yellow {
+  color: #ca8a04;
+}
+
+.message.message-green {
+  color: #16a34a;
 }
 
 .actions {
@@ -80,6 +107,7 @@ body {
   cursor: pointer;
 }
 
+.actions button.prev-btn,
 .actions button:last-child {
   background-color: #e2e8f0;
   color: #334155;
