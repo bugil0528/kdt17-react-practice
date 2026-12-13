@@ -1,5 +1,5 @@
-import TrafficLight from "./exercises/01-traffic-light/TrafficLight";
-function App() {
+import Example from "./exercises/02-example/Example";
+function Example() {
   return <TrafficLight />;
 }
 
