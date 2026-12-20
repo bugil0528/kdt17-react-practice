@@ -1,6 +1,5 @@
-import Example from "./exercises/02-example/Example";
-function Example() {
-  return <TrafficLight />;
-}
+import Battery from "./exercises/02-Battery/Battery";
 
-export default App;
+export default function App() {
+  return <Battery />;
+}
